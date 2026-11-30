@@ -1,0 +1,6 @@
+{
+  "invoice_number": "UE/2026/118",
+  "vendor_id": "V004",
+  "invoice_date": "04/03/2026",
+  "line_items": [{"sku": "LED-20W", "description": "LED tube light 20W", "quantity": "40", "unit_price": "312.75", "tax_rate": "0.18"}]
+}

@@ -1,0 +1,8 @@
+{
+  "invoice_number": "SI-2026-0311",
+  "vendor_id": "V005",
+  "invoice_date": "11-Mar-2026",
+  "line_items": [
+    {"sku": "COURIER-S", "description": "Courier charge, small parcel", "quantity": "1", "unit_price": "2.50", "tax_rate": "0.05"}
+  ]
+}

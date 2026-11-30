@@ -1,0 +1,25 @@
+From: Emily Carter <accounts@pinewood.io>
+To: payables@invoiceflow.example
+Subject: Invoice BILL-2026-7834
+Message-ID: <f55d9b16512e.18@pinewood.io>
+
+Dear Sir/Madam,
+
+Kindly find our tax invoice details for the goods supplied.
+
+Invoice No: BILL-2026-7834
+Invoice date: 05/22/2026
+Your PO ref: PO-1313
+Supplier: Pinewood Analytics Inc
+
+Item | Qty | Rate (INR)
+Extension board, 6 socket | 12 | 549.99
+Ballpoint pens, box of 50 | 3 | 245.50
+
+Grand total: Rs. 7336.38
+
+Please remit within the agreed credit period.
+
+Yours faithfully,
+Emily Carter
+Accounts, Pinewood Analytics Inc

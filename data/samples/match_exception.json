@@ -1,0 +1,17 @@
+{
+  "invoice": {"invoice_number": "UE/2026/131", "vendor_id": "V004", "invoice_date": "18/03/2026", "po_number": "PO-1107",
+    "line_items": [
+      {"sku": "LED-20W", "description": "LED tube light 20W", "quantity": "50", "unit_price": "312.75", "tax_rate": "0.18"},
+      {"sku": "EXT-6", "description": "Extension board, 6 socket", "quantity": "10", "unit_price": "599.00", "tax_rate": "0.18"},
+      {"sku": "CAT6-10", "description": "Ethernet cable Cat6, 10m", "quantity": "5", "unit_price": "420.00", "tax_rate": "0.18"}
+    ]},
+  "purchase_order": {"po_number": "PO-1107", "vendor_id": "V004", "lines": [
+      {"sku": "LED-20W", "quantity": "50", "unit_price": "312.75"},
+      {"sku": "EXT-6", "quantity": "10", "unit_price": "549.99"}
+  ]},
+  "receipts": [
+    {"receipt_id": "GR-610", "po_number": "PO-1107", "lines": [{"sku": "LED-20W", "quantity_received": "30"}, {"sku": "EXT-6", "quantity_received": "10"}]},
+    {"receipt_id": "GR-622", "po_number": "PO-1107", "lines": [{"sku": "LED-20W", "quantity_received": "15"}]},
+    {"receipt_id": "GR-623", "po_number": "PO-1188", "lines": [{"sku": "LED-20W", "quantity_received": "100"}]}
+  ]
+}

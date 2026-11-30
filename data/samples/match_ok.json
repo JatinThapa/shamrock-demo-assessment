@@ -1,0 +1,14 @@
+{
+  "invoice": {"invoice_number": "INV-2026-0042", "vendor_id": "V001", "invoice_date": "04/03/2026", "po_number": "PO-1001",
+    "line_items": [
+      {"sku": "PAPER-A4", "description": "A4 copier paper", "quantity": "10", "unit_price": "180.00", "tax_rate": "0.12"},
+      {"sku": "PEN-50", "description": "Ballpoint pens, box of 50", "quantity": "4", "unit_price": "249.00", "tax_rate": "0.18"}
+    ]},
+  "purchase_order": {"po_number": "PO-1001", "vendor_id": "V001", "lines": [
+      {"sku": "PAPER-A4", "quantity": "20", "unit_price": "180.00"},
+      {"sku": "PEN-50", "quantity": "4", "unit_price": "245.50"}
+  ]},
+  "receipts": [
+    {"receipt_id": "GR-501", "po_number": "PO-1001", "lines": [{"sku": "PAPER-A4", "quantity_received": "10"}, {"sku": "PEN-50", "quantity_received": "4"}]}
+  ]
+}

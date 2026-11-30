@@ -1,0 +1,8 @@
+{
+  "invoices": [
+    {"invoice_number": "INV-0042", "vendor_id": "V001", "invoice_date": "02/03/2026", "line_items": []},
+    {"invoice_number": "INV-0043", "vendor_id": "V001", "invoice_date": "05/03/2026", "line_items": []},
+    {"invoice_number": "inv 0042", "vendor_id": "V001", "invoice_date": "02/03/2026", "line_items": []},
+    {"invoice_number": "INV-0042", "vendor_id": "V004", "invoice_date": "09/03/2026", "line_items": []}
+  ]
+}

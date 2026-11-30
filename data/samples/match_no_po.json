@@ -1,0 +1,6 @@
+{
+  "invoice": {"invoice_number": "BL-77", "vendor_id": "V005", "invoice_date": "02-Apr-2026", "po_number": null,
+    "line_items": [{"sku": "FREIGHT-GS", "description": "Freight, Guwahati-Shillong", "quantity": "1", "unit_price": "3800.00", "tax_rate": "0.12"}]},
+  "purchase_order": null,
+  "receipts": []
+}

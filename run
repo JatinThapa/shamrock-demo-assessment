@@ -1,0 +1,4 @@
+#!/usr/bin/env bash
+# CLI entry point used by the grader. Keep this interface (see docs/cli.md).
+DIR="$(cd "$(dirname "$0")" && pwd)"
+PYTHONPATH="$DIR${PYTHONPATH:+:$PYTHONPATH}" exec python3 -m invoiceflow.cli "$@"

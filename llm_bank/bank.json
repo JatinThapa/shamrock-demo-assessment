@@ -1,0 +1,610 @@
+{
+ "<8b8cc3dd75f6.1@garoagro.in>": {
+  "id": "email_001",
+  "is_invoice": true,
+  "truth": {
+   "invoice_number": "BILL-2026-8202",
+   "vendor_name": "Garo Agro Traders",
+   "invoice_date": "2026-03-11",
+   "po_number": "PO-1688",
+   "currency": "INR",
+   "total": "7803.00",
+   "line_items": [
+    {
+     "description": "Organic turmeric, 1kg",
+     "quantity": "12",
+     "unit_price": "275.25"
+    },
+    {
+     "description": "A4 copier paper, 500 sheets",
+     "quantity": "25",
+     "unit_price": "180.00"
+    }
+   ]
+  },
+  "raw_date": "11/03/2026",
+  "quirks": {
+   "rate_limit_failures": 0,
+   "fenced": false,
+   "malformed_first": false,
+   "hallucinated_po": "PO-4001",
+   "hallucinated_invoice_number": "INV-2026-9001"
+  }
+ },
+ "<1f61acb70dd8.2@pinewood.io>": {
+  "id": "email_002",
+  "is_invoice": true,
+  "truth": {
+   "invoice_number": "BILL-2026-7434",
+   "vendor_name": "Pinewood Analytics Inc",
+   "invoice_date": "2026-03-12",
+   "po_number": null,
+   "currency": "INR",
+   "total": "12550.00",
+   "line_items": [
+    {
+     "description": "Steel almirah",
+     "quantity": "1",
+     "unit_price": "11250.00"
+    },
+    {
+     "description": "Visiting cards, 500 pcs",
+     "quantity": "2",
+     "unit_price": "650.00"
+    }
+   ]
+  },
+  "raw_date": "03/12/2026",
+  "quirks": {
+   "rate_limit_failures": 0,
+   "fenced": true,
+   "malformed_first": true,
+   "hallucinated_po": "PO-4002",
+   "hallucinated_invoice_number": "INV-2026-9002"
+  }
+ },
+ "<67630484f9d6.3@umiamelec.in>": {
+  "id": "email_003",
+  "is_invoice": true,
+  "truth": {
+   "invoice_number": "SI-2026-4926",
+   "vendor_name": "Umiam Electricals",
+   "invoice_date": "2026-09-03",
+   "po_number": "PO-1257",
+   "currency": "INR",
+   "total": "24589.50",
+   "line_items": [
+    {
+     "description": "Data analysis retainer (hours)",
+     "quantity": "12",
+     "unit_price": "1850.00"
+    },
+    {
+     "description": "LED tube light 20W",
+     "quantity": "5",
+     "unit_price": "312.75"
+    },
+    {
+     "description": "Organic turmeric, 1kg",
+     "quantity": "3",
+     "unit_price": "275.25"
+    }
+   ]
+  },
+  "raw_date": "03/09/2026",
+  "quirks": {
+   "rate_limit_failures": 2,
+   "fenced": true,
+   "malformed_first": false,
+   "hallucinated_po": "PO-4003",
+   "hallucinated_invoice_number": "INV-2026-9003"
+  }
+ },
+ "<338ff1c8046a.4@brahmalog.in>": {
+  "id": "email_004",
+  "is_invoice": true,
+  "truth": {
+   "invoice_number": "INV-2026-5540",
+   "vendor_name": "Brahmaputra Logistics",
+   "invoice_date": "2026-08-02",
+   "po_number": null,
+   "currency": "INR",
+   "total": "46250.00",
+   "line_items": [
+    {
+     "description": "Data analysis retainer (hours)",
+     "quantity": "25",
+     "unit_price": "1850.00"
+    }
+   ]
+  },
+  "raw_date": "02-Aug-2026",
+  "quirks": {
+   "rate_limit_failures": 0,
+   "fenced": false,
+   "malformed_first": false,
+   "hallucinated_po": "PO-4004",
+   "hallucinated_invoice_number": "INV-2026-9004"
+  }
+ },
+ "<52c7cc650109.5@cherracloud.in>": {
+  "id": "email_005",
+  "is_invoice": true,
+  "truth": {
+   "invoice_number": "BILL-2026-4362",
+   "vendor_name": "Cherrapunji Cloud Services",
+   "invoice_date": "2026-11-07",
+   "po_number": null,
+   "currency": "INR",
+   "total": "117052.50",
+   "line_items": [
+    {
+     "description": "Organic turmeric, 1kg",
+     "quantity": "10",
+     "unit_price": "275.25"
+    },
+    {
+     "description": "A4 copier paper, 500 sheets",
+     "quantity": "10",
+     "unit_price": "180.00"
+    },
+    {
+     "description": "Steel almirah",
+     "quantity": "10",
+     "unit_price": "11250.00"
+    }
+   ]
+  },
+  "raw_date": "07/11/2026",
+  "quirks": {
+   "rate_limit_failures": 0,
+   "fenced": true,
+   "malformed_first": false,
+   "hallucinated_po": "PO-4005",
+   "hallucinated_invoice_number": "INV-2026-9005"
+  }
+ },
+ "<157ab05f1dfa.6@lakesidehw.com>": {
+  "id": "email_006",
+  "is_invoice": true,
+  "truth": {
+   "invoice_number": null,
+   "vendor_name": "Lakeside Hardware LLC",
+   "invoice_date": "2026-03-07",
+   "po_number": "PO-1578",
+   "currency": "INR",
+   "total": "5040.00",
+   "line_items": [
+    {
+     "description": "Ethernet cable Cat6, 10m",
+     "quantity": "12",
+     "unit_price": "420.00"
+    }
+   ]
+  },
+  "raw_date": "03/07/2026",
+  "quirks": {
+   "rate_limit_failures": 1,
+   "fenced": true,
+   "malformed_first": false,
+   "hallucinated_po": "PO-4006",
+   "hallucinated_invoice_number": "INV-2026-9006"
+  }
+ },
+ "<f242454d4360.7@jaintiaprint.in>": {
+  "id": "email_007",
+  "is_invoice": true,
+  "truth": {
+   "invoice_number": "BILL-2026-8403",
+   "vendor_name": "Jaintia Print House",
+   "invoice_date": "2026-02-19",
+   "po_number": "PO-1613",
+   "currency": "INR",
+   "total": "7747.49",
+   "line_items": [
+    {
+     "description": "Extension board, 6 socket",
+     "quantity": "1",
+     "unit_price": "549.99"
+    },
+    {
+     "description": "Data analysis retainer (hours)",
+     "quantity": "3",
+     "unit_price": "1850.00"
+    },
+    {
+     "description": "Ballpoint pens, box of 50",
+     "quantity": "5",
+     "unit_price": "245.50"
+    },
+    {
+     "description": "Ethernet cable Cat6, 10m",
+     "quantity": "1",
+     "unit_price": "420.00"
+    }
+   ]
+  },
+  "raw_date": "19/02/2026",
+  "quirks": {
+   "rate_limit_failures": 0,
+   "fenced": false,
+   "malformed_first": true,
+   "hallucinated_po": "PO-4007",
+   "hallucinated_invoice_number": "INV-2026-9007"
+  }
+ },
+ "<a921dd843048.8@khasihills.in>": {
+  "id": "email_008",
+  "is_invoice": true,
+  "truth": {
+   "invoice_number": "SI-2026-2058",
+   "vendor_name": "Khasi Hills Office Supplies",
+   "invoice_date": "2026-10-16",
+   "po_number": "PO-1397",
+   "currency": "INR",
+   "total": "67217.00",
+   "line_items": [
+    {
+     "description": "Cloud VM, 4 vCPU (monthly)",
+     "quantity": "5",
+     "unit_price": "6250.00"
+    },
+    {
+     "description": "Printer toner cartridge",
+     "quantity": "12",
+     "unit_price": "2150.00"
+    },
+    {
+     "description": "Office chair, mesh",
+     "quantity": "2",
+     "unit_price": "4899.00"
+    },
+    {
+     "description": "A4 copier paper, 500 sheets",
+     "quantity": "2",
+     "unit_price": "180.00"
+    }
+   ]
+  },
+  "raw_date": "16/10/2026",
+  "quirks": {
+   "rate_limit_failures": 0,
+   "fenced": true,
+   "malformed_first": false,
+   "hallucinated_po": "PO-4008",
+   "hallucinated_invoice_number": "INV-2026-9008"
+  }
+ },
+ "<43d508f70239.9@garoagro.in>": {
+  "id": "email_009",
+  "is_invoice": true,
+  "truth": {
+   "invoice_number": "SI-2026-3760",
+   "vendor_name": "Garo Agro Traders",
+   "invoice_date": "2026-03-06",
+   "po_number": "PO-1765",
+   "currency": "INR",
+   "total": "64797.30",
+   "line_items": [
+    {
+     "description": "Organic turmeric, 1kg",
+     "quantity": "10",
+     "unit_price": "275.25"
+    },
+    {
+     "description": "Whiteboard markers, set of 4",
+     "quantity": "12",
+     "unit_price": "96.40"
+    },
+    {
+     "description": "Office chair, mesh",
+     "quantity": "12",
+     "unit_price": "4899.00"
+    },
+    {
+     "description": "Ethernet cable Cat6, 10m",
+     "quantity": "5",
+     "unit_price": "420.00"
+    }
+   ]
+  },
+  "raw_date": "06/03/2026",
+  "quirks": {
+   "rate_limit_failures": 1,
+   "fenced": true,
+   "malformed_first": false,
+   "hallucinated_po": "PO-4009",
+   "hallucinated_invoice_number": "INV-2026-9009"
+  }
+ },
+ "<a102b99bbe8d.10@pinewood.io>": {
+  "id": "email_010",
+  "is_invoice": true,
+  "truth": {
+   "invoice_number": "INV-2026-2041",
+   "vendor_name": "Pinewood Analytics Inc",
+   "invoice_date": "2026-10-03",
+   "po_number": "PO-1169",
+   "currency": "INR",
+   "total": "19050.00",
+   "line_items": [
+    {
+     "description": "Steel almirah",
+     "quantity": "1",
+     "unit_price": "11250.00"
+    },
+    {
+     "description": "Visiting cards, 500 pcs",
+     "quantity": "12",
+     "unit_price": "650.00"
+    }
+   ]
+  },
+  "raw_date": "10/03/2026",
+  "quirks": {
+   "rate_limit_failures": 2,
+   "fenced": false,
+   "malformed_first": false,
+   "hallucinated_po": "PO-4010",
+   "hallucinated_invoice_number": "INV-2026-9010"
+  }
+ },
+ "<bd85de8ef717.11@umiamelec.in>": {
+  "id": "email_011",
+  "is_invoice": false,
+  "truth": null,
+  "raw_date": null,
+  "quirks": {
+   "rate_limit_failures": 0,
+   "fenced": true,
+   "malformed_first": false,
+   "hallucinated_po": "PO-4011",
+   "hallucinated_invoice_number": "INV-2026-9011"
+  }
+ },
+ "<72aa213d2e45.12@brahmalog.in>": {
+  "id": "email_012",
+  "is_invoice": true,
+  "truth": {
+   "invoice_number": "SI-2026-0157",
+   "vendor_name": "Brahmaputra Logistics",
+   "invoice_date": "2026-06-12",
+   "po_number": null,
+   "currency": "INR",
+   "total": "962.50",
+   "line_items": [
+    {
+     "description": "Cardboard boxes, large",
+     "quantity": "25",
+     "unit_price": "38.50"
+    }
+   ]
+  },
+  "raw_date": "12-Jun-2026",
+  "quirks": {
+   "rate_limit_failures": 1,
+   "fenced": true,
+   "malformed_first": true,
+   "hallucinated_po": "PO-4012",
+   "hallucinated_invoice_number": "INV-2026-9012"
+  }
+ },
+ "<c7486be400ca.13@cherracloud.in>": {
+  "id": "email_013",
+  "is_invoice": true,
+  "truth": {
+   "invoice_number": "SI-2026-3920",
+   "vendor_name": "Cherrapunji Cloud Services",
+   "invoice_date": "2026-05-01",
+   "po_number": "PO-1459",
+   "currency": "INR",
+   "total": "25146.00",
+   "line_items": [
+    {
+     "description": "Ballpoint pens, box of 50",
+     "quantity": "12",
+     "unit_price": "245.50"
+    },
+    {
+     "description": "Data analysis retainer (hours)",
+     "quantity": "12",
+     "unit_price": "1850.00"
+    }
+   ]
+  },
+  "raw_date": "01/05/2026",
+  "quirks": {
+   "rate_limit_failures": 0,
+   "fenced": false,
+   "malformed_first": false,
+   "hallucinated_po": "PO-4013",
+   "hallucinated_invoice_number": "INV-2026-9013"
+  }
+ },
+ "<a5d9e6c639fa.14@lakesidehw.com>": {
+  "id": "email_014",
+  "is_invoice": true,
+  "truth": {
+   "invoice_number": "BILL-2026-1959",
+   "vendor_name": "Lakeside Hardware LLC",
+   "invoice_date": "2026-07-01",
+   "po_number": "PO-1773",
+   "currency": "INR",
+   "total": "1100.00",
+   "line_items": [
+    {
+     "description": "Visiting cards, 500 pcs",
+     "quantity": "1",
+     "unit_price": "650.00"
+    }
+   ]
+  },
+  "raw_date": "07/01/2026",
+  "quirks": {
+   "rate_limit_failures": 0,
+   "fenced": true,
+   "malformed_first": false,
+   "hallucinated_po": "PO-4014",
+   "hallucinated_invoice_number": "INV-2026-9014"
+  }
+ },
+ "<2ed7ca2b9be8.15@jaintiaprint.in>": {
+  "id": "email_015",
+  "is_invoice": true,
+  "truth": {
+   "invoice_number": "SI-2026-5612",
+   "vendor_name": "Jaintia Print House",
+   "invoice_date": "2026-09-10",
+   "po_number": "PO-1933",
+   "currency": "INR",
+   "total": "126187.45",
+   "line_items": [
+    {
+     "description": "Cardboard boxes, large",
+     "quantity": "25",
+     "unit_price": "38.50"
+    },
+    {
+     "description": "Extension board, 6 socket",
+     "quantity": "5",
+     "unit_price": "549.99"
+    },
+    {
+     "description": "Office chair, mesh",
+     "quantity": "25",
+     "unit_price": "4899.00"
+    }
+   ]
+  },
+  "raw_date": "10/09/2026",
+  "quirks": {
+   "rate_limit_failures": 1,
+   "fenced": true,
+   "malformed_first": false,
+   "hallucinated_po": "PO-4015",
+   "hallucinated_invoice_number": "INV-2026-9015"
+  }
+ },
+ "<104c0e95adb3.16@khasihills.in>": {
+  "id": "email_016",
+  "is_invoice": true,
+  "truth": {
+   "invoice_number": "SI-2026-1114",
+   "vendor_name": "Khasi Hills Office Supplies",
+   "invoice_date": "2026-02-05",
+   "po_number": "PO-1048",
+   "currency": "INR",
+   "total": "22200.00",
+   "line_items": [
+    {
+     "description": "Data analysis retainer (hours)",
+     "quantity": "12",
+     "unit_price": "1850.00"
+    }
+   ]
+  },
+  "raw_date": "05/02/2026",
+  "quirks": {
+   "rate_limit_failures": 0,
+   "fenced": false,
+   "malformed_first": false,
+   "hallucinated_po": "PO-4016",
+   "hallucinated_invoice_number": "INV-2026-9016"
+  }
+ },
+ "<924546ce981c.17@garoagro.in>": {
+  "id": "email_017",
+  "is_invoice": false,
+  "truth": null,
+  "raw_date": null,
+  "quirks": {
+   "rate_limit_failures": 2,
+   "fenced": true,
+   "malformed_first": true,
+   "hallucinated_po": "PO-4017",
+   "hallucinated_invoice_number": "INV-2026-9017"
+  }
+ },
+ "<f55d9b16512e.18@pinewood.io>": {
+  "id": "email_018",
+  "is_invoice": true,
+  "truth": {
+   "invoice_number": "BILL-2026-7834",
+   "vendor_name": "Pinewood Analytics Inc",
+   "invoice_date": "2026-05-22",
+   "po_number": "PO-1313",
+   "currency": "INR",
+   "total": "7336.38",
+   "line_items": [
+    {
+     "description": "Extension board, 6 socket",
+     "quantity": "12",
+     "unit_price": "549.99"
+    },
+    {
+     "description": "Ballpoint pens, box of 50",
+     "quantity": "3",
+     "unit_price": "245.50"
+    }
+   ]
+  },
+  "raw_date": "05/22/2026",
+  "quirks": {
+   "rate_limit_failures": 1,
+   "fenced": true,
+   "malformed_first": false,
+   "hallucinated_po": "PO-4018",
+   "hallucinated_invoice_number": "INV-2026-9018"
+  }
+ },
+ "<2b51cc63e970.19@umiamelec.in>": {
+  "id": "email_019",
+  "is_invoice": true,
+  "truth": {
+   "invoice_number": null,
+   "vendor_name": "Umiam Electricals",
+   "invoice_date": "2026-10-10",
+   "po_number": "PO-1858",
+   "currency": "INR",
+   "total": "5409.50",
+   "line_items": [
+    {
+     "description": "Whiteboard markers, set of 4",
+     "quantity": "5",
+     "unit_price": "96.40"
+    },
+    {
+     "description": "Data analysis retainer (hours)",
+     "quantity": "2",
+     "unit_price": "1850.00"
+    },
+    {
+     "description": "Ballpoint pens, box of 50",
+     "quantity": "5",
+     "unit_price": "245.50"
+    }
+   ]
+  },
+  "raw_date": "10/10/2026",
+  "quirks": {
+   "rate_limit_failures": 0,
+   "fenced": false,
+   "malformed_first": false,
+   "hallucinated_po": "PO-4019",
+   "hallucinated_invoice_number": "INV-2026-9019"
+  }
+ },
+ "<60047d30c6ee.20@brahmalog.in>": {
+  "id": "email_020",
+  "is_invoice": false,
+  "truth": null,
+  "raw_date": null,
+  "quirks": {
+   "rate_limit_failures": 0,
+   "fenced": true,
+   "malformed_first": false,
+   "hallucinated_po": "PO-4020",
+   "hallucinated_invoice_number": "INV-2026-9020"
+  }
+ }
+}

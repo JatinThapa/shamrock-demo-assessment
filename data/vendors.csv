@@ -1,0 +1,9 @@
+vendor_id,name,city,country,date_format,default_terms
+V001,Khasi Hills Office Supplies,Shillong,IN,DD/MM/YYYY,NET30
+V002,Garo Agro Traders,Tura,IN,DD/MM/YYYY,EOM30
+V003,Pinewood Analytics Inc,Austin,US,MM/DD/YYYY,NET45
+V004,Umiam Electricals,Shillong,IN,DD/MM/YYYY,NET15
+V005,Brahmaputra Logistics,Guwahati,IN,DD-MMM-YYYY,EOM30
+V006,Cherrapunji Cloud Services,Sohra,IN,DD/MM/YYYY,NET30
+V007,Lakeside Hardware LLC,Seattle,US,MM/DD/YYYY,NET30
+V008,Jaintia Print House,Jowai,IN,DD/MM/YYYY,EOM30

@@ -1,0 +1,7 @@
+{
+  "invoice_number": "JPH-2026-1212",
+  "vendor_id": "V008",
+  "invoice_date": "12/12/2026",
+  "payment_terms": "EOM30",
+  "line_items": [{"sku": "CARDS-500", "description": "Visiting cards, 500 pcs", "quantity": "6", "unit_price": "650.00", "tax_rate": "0.12"}]
+}
