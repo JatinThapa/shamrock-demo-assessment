@@ -13,8 +13,10 @@ For each bug: the **root cause** (not the symptom), how you found it, and the re
 - BUG-103:
 
 ## 3. FEAT-201: decisions
-- Same SKU on several invoice lines: what you chose and why.
-- Any other assumptions:
+- Same SKU on several invoice lines: aggregate invoiced quantities by SKU before comparing against PO and received quantities. Preserve the original invoice line order in the output.
+- Receipts belonging to other POs are ignored.
+- Price variance is triggered only when the absolute price difference exceeds 2% of the PO unit price. Exactly 2% is accepted.
+- Decimal arithmetic is used for quantity and price comparisons.
 
 ## 4. FEAT-202: LLM extraction
 - Your final prompt strategy and what you changed while iterating (what didn't work?):
