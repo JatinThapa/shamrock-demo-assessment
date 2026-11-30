@@ -2,7 +2,9 @@
 
 
 def normalise_invoice_number(number):
-    return number.strip().upper()
+    return "".join(
+        char for char in number.upper() if char.isalnum()
+    )
 
 
 def find_duplicates(invoices):
